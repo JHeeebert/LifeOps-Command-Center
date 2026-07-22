@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "A synthetic, AI-assisted personal operations demo for clear priorities, ownership, capacity, risk, and execution visibility.",
   applicationName: "LifeOps Command Center",
-  icons: { icon: "/app-icon?size=192", apple: "/app-icon?size=192" },
+  icons: { icon: "/favicon.ico" },
   robots: { index: true, follow: true },
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "LifeOps" },
   formatDetection: { telephone: false },

@@ -11,8 +11,7 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#0b1014",
     orientation: "portrait-primary",
     icons: [
-      { src: "/app-icon?size=192", sizes: "192x192", type: "image/png" },
-      { src: "/app-icon?size=512", sizes: "512x512", type: "image/png", purpose: "maskable" },
+      { src: "/favicon.ico", sizes: "any", type: "image/x-icon" },
     ],
   };
 }
