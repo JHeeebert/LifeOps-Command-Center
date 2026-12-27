@@ -28,7 +28,7 @@ The result answers practical operating questions: What must move today? Who owns
 - Mobile-first responsive design and accessible control labels
 - Unit tests for recurrence, completion, capacity, storage recovery, conflict, and data-quality logic
 
-## Five-minute recruiter path
+## Five-minute tour
 
 1. Open **Today** and scan completion, capacity, conflicts, and data gaps.
 2. Review **Decision attention** to see the evidence behind a human-owned decision.
