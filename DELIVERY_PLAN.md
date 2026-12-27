@@ -27,7 +27,7 @@ Add JSON import/export, a calendar adapter contract, stronger error and empty st
 
 ## Slice 4: Portfolio integration and deployment
 
-Deploy the demo, complete browser and accessibility checks, add a flagship case study to the main portfolio, and verify the recruiter path on phone and desktop.
+Deploy the demo, complete browser and accessibility checks, add a flagship case study to the main portfolio, and verify the five-minute tour on phone and desktop.
 
 ## Delivery controls
 
